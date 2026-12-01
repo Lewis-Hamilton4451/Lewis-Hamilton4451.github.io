@@ -15,6 +15,10 @@ permalink: /wp/mengxin/
 
 <p class="back-link"><a href="{{ '/wp/' | relative_url }}">&larr; 返回 My_WP</a></p>
 
+## 资料下载
+
+- [萌新 WP 合集（PDF）]({{ '/mengxin-wp.pdf' | relative_url }})
+
 <ul class="post-list">
   {% assign cat_posts = site.categories['_萌新'] %}
   {% for post in cat_posts %}
